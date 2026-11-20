@@ -1,0 +1,155 @@
+// src/data/products.js
+const products = [
+  // Men shoes
+  { id: 1, category: "men", name: "NIKE REACT HYPERDUNK FLYKNIT", price: 209, image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff", description: "Soft and stretchy material for a comfortable fit. Perfect for sports and casual wear.", colors: ["Black", "Blue"], stock: true },
+  { id: 2, category: "men", name: "Adidas Superstar", price: 225, image: "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/7ed0855435194229a525aad6009a0497_9366/Superstar_Shoes_White_EG4958_01_00_standard.jpg", description: "Originals SUPERSTAR II Men Black & White Training Shoes.", colors: ["Black", "Blue"], stock: true },
+  { id: 3, category: "men", name: "NIKE AIR FORCE 1", price: 220, image: "https://demo.posthemes.com/pos_sneaker/117-medium_default/nike-air-force-1.jpg", description: "Classic men's sneakers for everyday wear.", colors: ["White", "Black"], stock: true },
+  { id: 4, category: "men", name: "NIKE AIR ZOOM MARIAH", price: 215, image: "https://demo.posthemes.com/pos_sneaker/110-medium_default/nike-air-zoom-mariah.jpg", description: "High-performance running shoes for men.", colors: ["Black", "Red"], stock: true },
+  { id: 5, category: "men", name: "NIKE LUNARCHARGE", price: 150, image: "https://demo.posthemes.com/pos_sneaker/121-medium_default/nike-lunarcharge.jpg", description: "Comfortable shoes for casual and sports activities.", colors: ["Blue", "White"], stock: true },
+  { id: 6, category: "men", name: "Nike Zoom KDX EP", price: 200, image: "https://demo.posthemes.com/pos_sneaker/161-medium_default/nike-zoom-kdx-ep.jpg", description: "Durable performance shoes for basketball.", colors: ["Black", "Grey"], stock: true },
+  { id: 7, category: "men", name: "Reebok Classic Leather", price: 180, image: "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQiMNzy6bSJ1C8lI8NNecTiYrgX9b69GA-33SswhGXbFC1Nk8ET-RoX7lcvmtr3P-b_L7cvQtGNjVk9RgTkOmPcefQ5dNwmoK5HgG6mGisPQcTvGrdcC17Ntg", description: "Timeless style with comfortable cushioning.", colors: ["White", "Black"], stock: true },
+  { id: 8, category: "men", name: "Asics Gel-Kayano 27", price: 250, image: "https://m.media-amazon.com/images/I/71eT7IDR9QL._AC_UX695_.jpg", description: "High-performance running shoes for long distances.", colors: ["Black", "Blue"], stock: true },
+  { id: 9, category: "men", name: "New Balance 574", price: 190, image: "https://nb.scene7.com/is/image/NB/u574skb_nb_05_i?$pdpflexf22x$&qlt=80&fmt=webp&wid=880&hei=880", description: "Classic New Balance sneakers with retro style.", colors: ["Grey", "Blue"], stock: true },
+  { id: 10, category: "men", name: "Converse Chuck Taylor All Star", price: 170, image: "https://converse.static.n7.io/media/catalog/product/a/1/a14627c_a_107x1-web.jpg", description: "Iconic canvas sneakers for everyday wear.", colors: ["White", "Black"], stock: true },
+  { id: 11, category: "men", name: "Under Armour HOVR Phantom 3", price: 260, image: "https://www.underarmour.in/media/catalog/product/cache/94aed228cda806fc9e3c8a7bf666ca42/3/0/3027593-300-10-120240724104349941.jpg", description: "Innovative sneakers for running and training.", colors: ["Black", "Grey"], stock: true },
+  { id: 12, category: "men", name: "Skechers D'Lites", price: 200, image: "https://www.skechers.in/on/demandware.static/-/Sites-skechers_india/default/dwc8488a36/images/large/195969996423-1.jpg", description: "Comfortable casual sneakers for men.", colors: ["White", "Black"], stock: true },
+
+  // Women shoes
+  {
+    id: 13,
+    category: "women",
+    brand: "Nike",
+    size: ["6", "7", "8", "9"],
+    name: "NIKE AIR FORCE 1 WOMEN",
+    price: 4999,
+    image: "https://demo.posthemes.com/pos_sneaker/117-medium_default/nike-air-force-1.jpg",
+    inStock: true,
+  },
+  {
+    id: 14,
+    category: "women",
+    brand: "Nike",
+    size: ["6", "7", "8"],
+    name: "NIKE AIR ZOOM MARIAH WOMEN",
+    price: 6999,
+    image: "https://demo.posthemes.com/pos_sneaker/110-medium_default/nike-air-zoom-mariah.jpg",
+    inStock: true,
+  },
+  {
+    id: 15,
+    category: "women",
+    brand: "Adidas",
+    size: ["6", "7", "8", "9"],
+    name: "Adidas Superstar Women",
+    price: 7999,
+    image: "https://demo.posthemes.com/pos_sneaker/109-medium_default/nike-react-hyperdunk-flyknit.jpg",
+    inStock: true,
+  },
+  {
+    id: 16,
+    category: "women",
+    brand: "Nike",
+    size: ["6", "7", "8"],
+    name: "NIKE LUNARCHARGE WOMEN",
+    price: 5999,
+    image: "https://demo.posthemes.com/pos_sneaker/121-medium_default/nike-lunarcharge.jpg",
+    inStock: true,
+  },
+  {
+    id: 17,
+    category: "women",
+    brand: "Nike",
+    size: ["7", "8", "9"],
+    name: "Nike Zoom KDX EP Women",
+    price: 6499,
+    image: "https://demo.posthemes.com/pos_sneaker/161-medium_default/nike-zoom-kdx-ep.jpg",
+    inStock: true,
+  },
+  {
+    id: 18,
+    category: "women",
+    brand: "Aretto",
+    size: ["6", "7", "8"],
+    name: "ARETTO Women",
+    price: 8999,
+    image: "https://demo.posthemes.com/pos_sneaker/105-medium_default/nike-react-hyperdunk-flyknit.jpg",
+    inStock: true,
+  },
+
+  // Kids shoes
+  {
+    id: 19,
+    category: "kids",
+    name: "ARETTO Kids",
+    brand: "ARETTO Kids",
+    size: [3, 4, 5],
+    price: 999,
+    image: "https://m.media-amazon.com/images/I/51ZE5wHoOgL._SY695_.jpg",
+    description: "Comfortable and colorful shoes for kids.",
+    colors: ["Blue", "Yellow"],
+    inStock: true
+  },
+  {
+    id: 20,
+    category: "kids",
+    name: "Sparx Boys Sneaker",
+    brand: "Sparx Boys Sneaker",
+    size: [3, 4, 5],
+    price: 899,
+    image: "https://m.media-amazon.com/images/I/71RVXe5SZnL._SX695_.jpg",
+    description: "Durable kids sneaker for daily wear.",
+    colors: ["Green", "White"],
+    inStock: true
+  },
+  {
+    id: 21,
+    category: "kids",
+    name: "Aerokick Kids",
+    brand: "Aerokick Kids",
+    size: [3, 4],
+    price: 499,
+    image: "https://m.media-amazon.com/images/I/51FDqE1uVWL._SY695_.jpg",
+    description: "Stylish sneakers for kids.",
+    colors: ["Pink", "Blue"],
+    inStock: true
+  },
+  {
+    id: 22,
+    category: "kids",
+    name: "ASIAN Kids",
+    brand: "ASIAN Kids",
+    size: [4, 5],
+    price: 699,
+    image: "https://m.media-amazon.com/images/I/71IjMJnpvsL._SY695_.jpg",
+    description: "Comfortable school shoes for kids.",
+    colors: ["Blue", "White"],
+    inStock: true
+  },
+  {
+    id: 23,
+    category: "kids",
+    name: "GIGAHERTZ Kids",
+    brand: "GIGAHERTZ Kids",
+    size: [3, 5],
+    price: 599,
+    image: "https://m.media-amazon.com/images/I/413pET+bUdL._SY695_.jpg",
+    description: "Durable casual shoes for kids.",
+    colors: ["Red", "Yellow"],
+    inStock: true
+  },
+  {
+    id: 24,
+    category: "kids",
+    name: "Dewk Berries Kids",
+    brand: "Dewk Berries Kids",
+    size: [4, 5],
+    price: 999,
+    image: "https://m.media-amazon.com/images/I/81D7msio8pL._SX695_.jpg",
+    description: "Kids sports shoes.",
+    colors: ["Black", "White"],
+    inStock: true
+  }
+
+];
+
+export default products;

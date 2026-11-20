@@ -1,0 +1,72 @@
+/* ============================= */
+/* DEFAULT (ON CAROUSEL)         */
+/* ============================= */
+.main-navbar {
+  background: transparent !important;
+  padding: 12px 0;
+  transition: all 0.35s ease;
+  z-index: 999;
+}
+
+/* DARK TEXT ON CAROUSEL */
+.main-navbar .brand-logo,
+.main-navbar .nav-link,
+.main-navbar .icon-btn,
+.main-navbar svg {
+  color: #111111 !important; /* DARK */
+}
+
+/* ============================= */
+/* AFTER CAROUSEL (SCROLLED)     */
+/* ============================= */
+.main-navbar.scrolled {
+  background: #0b0b0b !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.45);
+}
+
+/* WHITE TEXT AFTER SCROLL */
+.main-navbar.scrolled .brand-logo,
+.main-navbar.scrolled .nav-link,
+.main-navbar.scrolled .icon-btn,
+.main-navbar.scrolled svg {
+  color: #ffffff !important;
+}
+
+/* ============================= */
+/* BRAND LOGO                    */
+/* ============================= */
+.brand-logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+/* ============================= */
+/* ICON BUTTONS                  */
+/* ============================= */
+.icon-btn {
+  background: transparent !important;
+  border: none !important;
+  font-size: 18px;
+}
+
+/* ============================= */
+/* SEARCH INPUT                  */
+/* ============================= */
+.search-input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* ============================= */
+/* DROPDOWN FIX                  */
+/* ============================= */
+.dropdown-toggle {
+  background: transparent !important;
+  border: none !important;
+}
+
+.dropdown-toggle::after {
+  display: none;
+}

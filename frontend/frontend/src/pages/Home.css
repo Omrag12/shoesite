@@ -1,0 +1,29 @@
+.collection-section {
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+/* View All Button */
+.view-all-btn {
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-width: 1.5px;
+  transition: all 0.3s ease;
+}
+
+.view-all-btn:hover {
+  background-color: #000;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Product hover effect */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}

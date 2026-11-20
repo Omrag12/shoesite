@@ -1,0 +1,67 @@
+.hero-banner {
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+}
+
+.hero-banner.yellow {
+  background: #f4f1ea;
+}
+
+.hero-banner.dark {
+  background: #E6E8FF;
+  color: #0f0f0f;
+}
+
+.hero-content {
+  max-width: 420px;
+}
+
+/* Text animations */
+.animated-tag {
+  display: inline-block;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards 0.2s;
+}
+
+.animated-title {
+  font-size: 52px;
+  font-weight: 800;
+  margin: 10px 0;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards 0.5s;
+}
+
+.animated-desc {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards 0.8s;
+}
+
+.animated-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-weight: 600;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards 1.1s;
+}
+
+.hero-product {
+  width: 420px;
+  animation: floatShoe 3s ease-in-out infinite;
+}
+
+@keyframes floatShoe {
+  0% { transform: translateY(0) rotate(-12deg); }
+  50% { transform: translateY(-25px) rotate(-12deg); }
+  100% { transform: translateY(0) rotate(-12deg); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
